@@ -57,8 +57,8 @@ const locations = [
 
 function initMap() {
   map = new google.maps.Map(document.getElementById("map"), {
-    center: { lat: 34.23945, lng: -118.52875 },
-    zoom: 17,
+    center: { lat: 34.23934, lng: -118.52893 },
+    zoom: 16,
     mapTypeId: "roadmap",
     disableDefaultUI: true,
     gestureHandling: "none",
