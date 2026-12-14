@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CSUN Map Quiz</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="quiz-container">
+    <section class="quiz-panel">
+      <h1>CSUN Map Quiz</h1>
+      <p class="directions">Double click the map where you think the location is.</p>
+
+      <div class="quiz-info">
+        <p id="question">Loading question...</p>
+        <p id="progress">Question 1 of 5</p>
+        <p id="timer">Time: 0 seconds</p>
+      </div>
+
+      <div id="message" class="message">Good luck!</div>
+      <div id="history" class="history"></div>
+
+      <div id="final-score" class="final-score hidden"></div>
+      <button id="restart-button" class="hidden" type="button">Play Again</button>
+    </section>
+
+    <section class="map-panel">
+      <div id="map">
+        <p class="map-placeholder">Add your Google Maps API key to load the map.</p>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+  <script
+    src="https://maps.googleapis.com/maps/api/js?key=placeholderformyapikey&callback=initMap"
+    async
+    defer>
+  </script>
+</body>
+</html>
